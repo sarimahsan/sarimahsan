@@ -16,7 +16,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
-    <img src="assets/metrics-light.svg" alt="6,100+ open-source downloads · 2 published papers · 8+ systems and ML projects · PyPI author" width="100%">
+    <img src="assets/metrics-light.svg" alt="15,000+ open-source downloads · 2 published papers · 8+ systems and ML projects · PyPI author" width="100%">
   </picture>
 </div>
 
